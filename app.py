@@ -21,6 +21,7 @@ import rrhh_martin
 import rrhh_actividad
 import rrhh_recepcion_proveedor
 import rrhh_ecommerce_sucursal
+import cajas_control_descuentos
 # Configuración global
 st.set_page_config(page_title="Sistema de Automatización", layout="wide", page_icon="🛠️")
 
@@ -119,7 +120,8 @@ elif area == "Control cajas":
         "Consulta por forma de pago",
         "Consulta por descuentos empleados",
         "Consulta de clientes por venta",
-        "Consulta de ventas por banco"
+        "Consulta de ventas por banco",
+        "Control de Descuentos"
     ])
     if opcion == "Consulta por forma de pago":
         cajas_formas_de_pago.run()
@@ -129,6 +131,8 @@ elif area == "Control cajas":
         cajas_ventas_cliente.run()
     elif opcion == "Consulta de ventas por banco":
         cajas_ventas_banco.run()
+    elif opcion == "Control de Descuentos":
+        cajas_control_descuentos.run()
     
 
 # --- PIE DE PÁGINA ---
